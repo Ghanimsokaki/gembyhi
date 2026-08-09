@@ -1,7 +1,7 @@
 import streamlit as st
 from openai import OpenAI
 
-BASE_URL = "https://your-app.lovable.app/api/public/v1"
+BASE_URL = "https://a3019ed5-f982-4741-b92e-50c538bfba53.lovableproject.com/api/public/v1"
 MODELS = ["Hwiiiiiiii/gemby.v1", "Hwiiiiiiii/gemby-plant"]
 
 st.set_page_config(page_title="Gemby Chat", page_icon="?")
